@@ -1,28 +1,28 @@
 class Tarsc < Formula
   desc "IDL compiler for the Tars RPC framework"
   homepage "https://github.com/TarsCloud/protoc"
-  version "1.1.5"
+  version "1.1.6"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/TarsCloud/protoc/releases/download/v1.1.5/tarsc-v1.1.5-darwin-arm64.zip"
-      sha256 "57a4883fb8145562b1e291af6823b627353b97491940c211fd3094ac938c90cb"
+      url "https://github.com/TarsCloud/protoc/releases/download/v1.1.6/tarsc-v1.1.6-darwin-arm64.zip"
+      sha256 "b02e28daed6166b52916b3f8f3d362780b15edc06809e68da03ea6247b155c43"
     end
     on_intel do
-      url "https://github.com/TarsCloud/protoc/releases/download/v1.1.5/tarsc-v1.1.5-darwin-amd64.zip"
-      sha256 "49e2740061c5a6aeeb73fd9959037232590659e21e02acb4e56bd1aee6b5ffa3"
+      url "https://github.com/TarsCloud/protoc/releases/download/v1.1.6/tarsc-v1.1.6-darwin-amd64.zip"
+      sha256 "bff33c5d837ed068f6075338788db6ee11f9ea17de356cb81d12874fdb8d53a7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TarsCloud/protoc/releases/download/v1.1.5/tarsc-v1.1.5-linux-arm64.zip"
-      sha256 "ac39306fbe9d2710e8ce8df45f444c56dc8194d270e1b36896c22b1837af8057"
+      url "https://github.com/TarsCloud/protoc/releases/download/v1.1.6/tarsc-v1.1.6-linux-arm64.zip"
+      sha256 "df21e9f8578237ca5225bc3cc33aed52cafeca39279ec37747e3e70f43407d9d"
     end
     on_intel do
-      url "https://github.com/TarsCloud/protoc/releases/download/v1.1.5/tarsc-v1.1.5-linux-amd64.zip"
-      sha256 "d4c10c7473f3166cf9f102d4a93d3771635f11161d1a6345c4294a5f6d5fcfbb"
+      url "https://github.com/TarsCloud/protoc/releases/download/v1.1.6/tarsc-v1.1.6-linux-amd64.zip"
+      sha256 "0c1feda07ef03381713c102cc3f17ee5ee1746ba2bd2dd97440e16c94c411feb"
     end
   end
 
